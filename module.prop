@@ -1,0 +1,6 @@
+id=scylla
+name=Scylla
+version=v1.2
+versionCode=3
+author=genksome
+description=Dumps key system libraries and APKs to /sdcard/Scylla_Dump for reverse engineering :)
